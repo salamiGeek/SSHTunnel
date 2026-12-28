@@ -6,6 +6,18 @@
 
 **Windows 10 22H2 / 11 x64** · **免安装** · [MIT 许可证](LICENSE)
 
+## 界面预览
+
+主窗口可同时查看多条隧道的连接状态、本地端口和远端目标。下方日志记录每条隧道的连接过程。
+
+![SSH 隧道助手主窗口，展示 Web 服务、开发数据库和监控面板的转发规则](docs/screenshots/main.png)
+
+| 编辑隧道 | 首次连接时核对主机指纹 |
+| :---: | :---: |
+| ![编辑隧道，设置 SSH 主机、端口映射和断线重连](docs/screenshots/editor.png) | ![确认服务器身份，核对 SHA-256 指纹后再信任](docs/screenshots/trust.png) |
+
+截图中的主机、账号、指纹和连接记录均为演示数据。实际连接时，请向服务器管理员核对指纹。
+
 ## 下载与使用
 
 从 [GitHub Releases](https://github.com/salamiGeek/SSHTunnel/releases/latest) 下载名称含有 **Portable** 的 ZIP 和对应的 SHA-256 校验文件。GitHub 自动生成的 Source code 压缩包仅含源码。
