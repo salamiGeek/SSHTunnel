@@ -1,0 +1,35 @@
+# Build output and local tools
+bin/
+obj/
+dist/
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+__pycache__/
+*.zip
+*.exe
+*.dll
+*.pdb
+
+# Never commit runtime data, credentials or personal notes
+Data/
+.ssh/
+.env*
+*.log*
+*.bak
+*.tmp
+*.json
+*.pem
+*.ppk
+*.key
+*.pub
+*.pfx
+*.p12
+id_*
+known_hosts*
+authorized_keys*
+config
+DESIGN.md
+SSHTunnel.png
